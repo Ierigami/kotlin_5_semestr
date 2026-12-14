@@ -1,0 +1,53 @@
+package com.example.module3
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun ThemeDemoScreen() {
+    Surface(
+        modifier = Modifier.fillMaxSize(),
+        color = MaterialTheme.colorScheme.background
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .safeDrawingPadding()
+                .padding(24.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(24.dp)
+        ) {
+            Text(
+                text = "Kotlin_3moduleTheme",
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.primary
+            )
+
+            Text(
+                text = "Проверка пользовательской типографики",
+                style = MaterialTheme.typography.bodyMedium
+            )
+
+            Card(
+                shape = MaterialTheme.shapes.medium
+            ) {
+                Text(
+                    text = "Это Card с формой из темы",
+                    modifier = Modifier.padding(16.dp),
+                    style = MaterialTheme.typography.bodyMedium
+                )
+            }
+
+            Button(
+                onClick = {},
+                shape = MaterialTheme.shapes.large
+            ) {
+                Text("Кнопка из темы")
+            }
+        }
+    }
+}
